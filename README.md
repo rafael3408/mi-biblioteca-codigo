@@ -1,2 +1,2 @@
-# mi-biblioteca-de-c-digo
+# mi-biblioteca-de-codigo
 snipperts de códigos
